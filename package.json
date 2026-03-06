@@ -1,0 +1,12 @@
+{
+  "name": "ri4",
+  "version": "1.0.0",
+  "description": "ri4",
+  "license": "ISC",
+  "author": "rafaelmatesco",
+  "type": "module",
+  "main": "RI4.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
